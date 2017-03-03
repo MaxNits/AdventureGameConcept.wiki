@@ -18,7 +18,10 @@ Our ideal user has the following characteristics:
 - teens aged 13-19
 - young adults aged 20-30
 - played adventure games in the past
-- likes ambient music/atmosphere/nature
+- likes ambient music/atmosphere/nature  
+
+Although young males are the primary targeted user, the game at its fundamental level has a
+more universal appeal.
 
 # Functional Specifications
 ### Core Game Play
