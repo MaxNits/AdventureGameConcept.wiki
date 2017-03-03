@@ -4,18 +4,4 @@ Purpose of this project is to incorporate all the Unreal Engine knowledge gained
 ## Design Goals
 ## Influences & Sources
 ## Target Market
-
-=======================
-#Story
-
-#Characters
-
-#Environment / Level
-
-#Gameplay
-
-#Art Description
-
-#Sound
-
-#User Interface and Controls
+***
