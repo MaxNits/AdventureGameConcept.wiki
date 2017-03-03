@@ -14,3 +14,23 @@ Purpose of this project is to incorporate all the Unreal Engine knowledge gained
 ### Game Play Elements
 ### Game Physics and Statistics
 ### Multiplayer
+
+## User Interface
+### Flow Chart
+### GUI Objects
+
+## Art and Video
+This section is incomplete due to small scale of the project, and not much art or cinematic's is assumed to be present.
+
+## Sound and Music
+### Overall Goals
+### Sound FX
+
+## Story
+### Player Characters
+### Secondary Characters
+### Enemy Characters
+### Story theme
+### Visual theme
+### Story Outline
+
