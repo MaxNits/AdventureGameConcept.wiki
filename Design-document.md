@@ -43,7 +43,7 @@ Currently Unreal Engine 4.15 is used in development.
 ### Platform and OS
 Windows 7/8/10 x32, x64.
 
-# PRODUCTION SCHEDULE
+# Production Schedule
 ### Scope
 ### Scheduling
 ### Dependencies
