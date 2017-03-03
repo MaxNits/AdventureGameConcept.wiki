@@ -70,7 +70,10 @@ music volume.
 This section is incomplete due to small scale of the project, and not much art or cinematic's is assumed to be present.
 
 ## Sound and Music
+
 ### Overall Goals
+The goal of the music within the game is to set the mood of the world as well as recognize a moment of success. Music plays great role in such a project and is aimed to submerge a person into story atmosphere. The whole game is seen to be somewhat of a interactive movie or dynamic comic book, thus the music is required to be one of the corner stones.
+
 ### Sound FX
 
 # Story
