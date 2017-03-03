@@ -3,15 +3,21 @@ Purpose of this project is to incorporate all the Unreal Engine knowledge gained
 Reference GDD - http://marceltau.com/files/Arcana_Project_GDD.pdf
 
 # Game Description
+The game is an adventure game with simple yet involving mechanics, reactive environment and immersive storyline.
+
 ### Design Goals
+The game aims to achieve the following goals:
+- provide 
+
 ### Influences & Sources
-Research is still in progress, however there is modern tendency in adventure games genre which to great extent is present in games: The Last Guardian, Rime, The Witness, The Legend Of Zelda: Breath Of The Wild. Common theme is graphical and musical atmosphere combined with simple gaming mechanics which emerges player into fictional universe.
+Research is still in progress, however there is modern tendency in adventure games genre which to great extent is present in games: The Last Guardian, Rime, The Witness, The Legend Of Zelda: Breath Of The Wild. Common theme is rich graphical and musical atmosphere combined with simple gaming mechanics which emerges player into fictional universe.
+
 ### Target Market
 Our ideal user has the following characteristics:
-* teens aged 13-19
-* young adults aged 20-30
-* played adventure games in the past
-* likes ambient music/atmosphere/nature
+- teens aged 13-19
+- young adults aged 20-30
+- played adventure games in the past
+- likes ambient music/atmosphere/nature
 
 # Functional Specifications
 ### Core Game Play
