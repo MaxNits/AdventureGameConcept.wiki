@@ -1,5 +1,7 @@
 story
+
 characters
+
 environment/level
 gameplay
 art description
