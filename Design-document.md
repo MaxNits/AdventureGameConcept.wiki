@@ -2,12 +2,13 @@ Purpose of this project is to incorporate all the Unreal Engine knowledge gained
 
 Reference GDD - http://marceltau.com/files/Arcana_Project_GDD.pdf
 
-## Game Description
+# Game Description
 ### Design Goals
 ### Influences & Sources
 ### Target Market
 
-## Functional Specifications
+
+# Functional Specifications
 ### Core Game Play
 ### Game Flow
 ### Characters / Units
@@ -15,18 +16,18 @@ Reference GDD - http://marceltau.com/files/Arcana_Project_GDD.pdf
 ### Game Physics and Statistics
 ### Multiplayer
 
-## User Interface
+# User Interface
 ### Flow Chart
 ### GUI Objects
 
-## Art and Video
+# Art and Video
 This section is incomplete due to small scale of the project, and not much art or cinematic's is assumed to be present.
 
 ## Sound and Music
 ### Overall Goals
 ### Sound FX
 
-## Story
+# Story
 ### Player Characters
 ### Secondary Characters
 ### Enemy Characters
@@ -34,15 +35,15 @@ This section is incomplete due to small scale of the project, and not much art o
 ### Visual theme
 ### Story Outline
 
-## Level requirements
+# Level requirements
 
-## Technical Specifications
+# Technical Specifications
 ### Game Engine
 Currently Unreal Engine 4.15 is used in development.
 ### Platform and OS
 Windows 7/8/10 x32, x64.
 
-## PRODUCTION SCHEDULE
+# PRODUCTION SCHEDULE
 ### Scope
 ### Scheduling
 ### Dependencies
