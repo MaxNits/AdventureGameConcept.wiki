@@ -6,7 +6,11 @@ Reference GDD - http://marceltau.com/files/Arcana_Project_GDD.pdf
 ### Design Goals
 ### Influences & Sources
 ### Target Market
-
+Our ideal user has the following characteristics:
+* teens aged 13-19
+* young adults aged 20-30
+* played adventure games in the past
+* likes ambient music/atmosphere/nature
 
 # Functional Specifications
 ### Core Game Play
