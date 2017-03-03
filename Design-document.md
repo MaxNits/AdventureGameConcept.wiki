@@ -1,9 +1,7 @@
-story
-
-characters
-
-environment/level
-gameplay
-art description
-sound
-user interface and controls
+#Story
+#Characters
+#Environment / Level
+#Gameplay
+#Art Description
+#Sound
+#User Interface and Controls
