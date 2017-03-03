@@ -11,7 +11,7 @@ The game aims to achieve the following goals:
 - (add more)
 
 ### Influences & Sources
-Research is still in progress, however there is modern tendency in adventure games genre which to great extent is present in games: The Last Guardian, Rime, The Witness, The Legend Of Zelda: Breath Of The Wild. Common theme is rich graphical and musical atmosphere combined with simple gaming mechanics which emerges player into fictional universe.
+Research is still in progress, however there is modern tendency in adventure games genre which to great extent is present in games: _The Last Guardian, Rime, The Witness, The Legend Of Zelda: Breath Of The Wild_. Common theme is rich graphical and musical atmosphere combined with simple gaming mechanics which emerges player into fictional universe.
 
 ### Target Market
 Our ideal user has the following characteristics:
