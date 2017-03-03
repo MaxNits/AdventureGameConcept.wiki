@@ -37,6 +37,10 @@ This section is incomplete due to small scale of the project, and not much art o
 ## Level requirements
 
 ## Technical Specifications
+### Game Engine
+Currently Unreal Engine 4.15 is used in development.
+### Platform and OS
+Windows 7/8/10 x32, x64.
 
 ## PRODUCTION SCHEDULE
 ### Scope
