@@ -34,3 +34,12 @@ This section is incomplete due to small scale of the project, and not much art o
 ### Visual theme
 ### Story Outline
 
+## Level requirements
+
+## Technical Specifications
+
+## PRODUCTION SCHEDULE
+### Scope
+### Scheduling
+### Dependencies
+### Cost Estimate
