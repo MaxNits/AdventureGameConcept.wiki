@@ -26,6 +26,12 @@ more universal appeal.
 # Functional Specifications
 ### Core Game Play
 ### Game Flow
+Actions that the Player Character can perform are:
+- Move across the map
+- Jump up and climb up small rocks, edges
+- Fight enemies (?)
+- Interact with items, collect them
+
 ### Characters / Units
 ### Game Play Elements
 ### Game Physics and Statistics
