@@ -26,17 +26,26 @@ more universal appeal.
 # Functional Specifications
 ### Core Game Play
 ### Game Flow
-Actions that the Player Character can perform are:
+Actions that the Player Character (PC) can perform are:
 - Move across the map
 - Jump up and climb up small rocks, edges
 - Fight enemies (?)
-- Interact with items, collect them
+- Interact with items, collect and use them
 
 ### Characters / Units
 - _Main character_ - 
+- _Old man in front of his hut_ - 
+- _Sailor at port_ - 
 
 ### Game Play Elements
+These are elements present in the game level that the PC can interact with:
+- Gear levers to start up mechanisms
+- Buttons to open / enable something
+- Keys to unlock doors
+- (tbd)
+
 ### Game Physics and Statistics
+
 ### Multiplayer
 
 # User Interface
