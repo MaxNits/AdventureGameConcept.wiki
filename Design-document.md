@@ -33,6 +33,8 @@ Actions that the Player Character can perform are:
 - Interact with items, collect them
 
 ### Characters / Units
+- _Main character_ - 
+
 ### Game Play Elements
 ### Game Physics and Statistics
 ### Multiplayer
