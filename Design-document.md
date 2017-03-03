@@ -31,11 +31,14 @@ Actions that the Player Character (PC) can perform are:
 - Jump up and climb up small rocks, edges
 - Fight enemies (?)
 - Interact with items, collect and use them
+- Sprint while Stamina level is available
+- (tbd)
 
 ### Characters / Units
 - _Main character_ - 
 - _Old man in front of his hut_ - 
 - _Sailor at port_ - 
+- (tbd)
 
 ### Game Play Elements
 These are elements present in the game level that the PC can interact with:
@@ -45,12 +48,21 @@ These are elements present in the game level that the PC can interact with:
 - (tbd)
 
 ### Game Physics and Statistics
+Physics in the game work as such:
+- player walks and can perform single sprints with stamina level decreasing
+- player jumps in regular person's fashion
+- gravity is standard
+- (tbd)
 
 ### Multiplayer
+The game is strictly a single-player.
 
 # User Interface
 ### Flow Chart
 ### GUI Objects
+- _Splash:_ This is the initial screen and introduces the studio logo.
+- _Main Menu:_ Presents all of the possible choices for the user as well as a dynamic graphic scene that
+introduces the look and feel of the game and of the series with involving musical background.
 
 # Art and Video
 This section is incomplete due to small scale of the project, and not much art or cinematic's is assumed to be present.
