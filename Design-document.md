@@ -63,6 +63,8 @@ The game is strictly a single-player.
 - _Splash:_ This is the initial screen and introduces the studio logo.
 - _Main Menu:_ Presents all of the possible choices for the user as well as a dynamic graphic scene that
 introduces the look and feel of the game and of the series with involving musical background.
+- _Options:_ Gives the user the ability to control some of the game’s attributes, such as sound volume and
+music volume.
 
 # Art and Video
 This section is incomplete due to small scale of the project, and not much art or cinematic's is assumed to be present.
