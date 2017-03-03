@@ -7,8 +7,8 @@ The game is an adventure game with simple yet involving mechanics, reactive envi
 
 ### Design Goals
 The game aims to achieve the following goals:
-- Create pleasant atmosphere for player to relax and enjoy story evolving process
-- Develop an intriguing gameplay based on solving puzzles, fighting enemies with sophisticated methods, developing storyline
+- Create pleasant atmosphere for player to relax and enjoy evolving of the story
+- (add more)
 
 ### Influences & Sources
 Research is still in progress, however there is modern tendency in adventure games genre which to great extent is present in games: The Last Guardian, Rime, The Witness, The Legend Of Zelda: Breath Of The Wild. Common theme is rich graphical and musical atmosphere combined with simple gaming mechanics which emerges player into fictional universe.
