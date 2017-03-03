@@ -5,7 +5,9 @@ Reference GDD - http://marceltau.com/files/Arcana_Project_GDD.pdf
 ## Game Description
 ### Design Goals
 ### Influences & Sources
-### Target Market
+### Target Market  
+
+***
 
 ## Functional Specifications
 ### Core Game Play
