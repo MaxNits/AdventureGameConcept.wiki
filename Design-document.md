@@ -5,6 +5,7 @@ Reference GDD - http://marceltau.com/files/Arcana_Project_GDD.pdf
 # Game Description
 ### Design Goals
 ### Influences & Sources
+Research is still in progress, however there is modern tendency in adventure games genre which to great extent is present in games: The Last Guardian, Rime, The Witness, The Legend Of Zelda: Breath Of The Wild. Common theme is graphical and musical atmosphere combined with simple gaming mechanics which emerges player into fictional universe.
 ### Target Market
 Our ideal user has the following characteristics:
 * teens aged 13-19
