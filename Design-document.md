@@ -8,6 +8,7 @@ The game is an adventure game with simple yet involving mechanics, reactive envi
 ### Design Goals
 The game aims to achieve the following goals:
 - Create pleasant atmosphere for player to relax and enjoy evolving of the story
+- Immerse player into set of riddles that convey the story
 - (add more)
 
 ### Influences & Sources
