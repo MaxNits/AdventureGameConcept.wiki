@@ -33,6 +33,7 @@ Actions that the Player Character (PC) can perform are:
 - Fight enemies (?)
 - Interact with items, collect and use them
 - Sprint while Stamina level is available
+- Craft or combine necessary for quests items from the inventory
 - (tbd)
 
 ### Characters / Units
@@ -46,6 +47,7 @@ These are elements present in the game level that the PC can interact with:
 - Gear levers to start up mechanisms
 - Buttons to open / enable something
 - Keys to unlock doors
+- Crafting materials, parts of some whole mechanism, chemicals
 - (tbd)
 
 ### Game Physics and Statistics
